@@ -1,0 +1,11 @@
+/* Small, beginner-friendly custom styles on top of Bootstrap */
+.card { border-radius: 10px; }
+.navbar-brand { letter-spacing: 0; }
+.item-thumb {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,.1);
+}
+

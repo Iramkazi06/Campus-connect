@@ -1,0 +1,16 @@
+<?php
+// Copy this file to config/local.php and edit for your machine.
+
+return [
+  'app' => [
+    'base_url' => 'http://localhost/lostfound-portal/public',
+  ],
+  'db' => [
+    'host' => '127.0.0.1',
+    'port' => 3306,
+    'name' => 'lostfound_portal',
+    'user' => 'root',
+    'pass' => '',
+  ],
+];
+

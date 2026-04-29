@@ -1,0 +1,79 @@
+erDiagram
+  USERS ||--o{ LOST_ITEMS : reports
+  USERS ||--o{ FOUND_ITEMS : reports
+  USERS ||--o{ CLAIMS : submits
+  USERS ||--o{ ADMIN_LOGS : creates
+  USERS ||--o{ NOTIFICATIONS : receives
+  CATEGORIES ||--o{ LOST_ITEMS : classifies
+  CATEGORIES ||--o{ FOUND_ITEMS : classifies
+
+  USERS {
+    int id PK
+    varchar name
+    varchar email UK
+    varchar password_hash
+    enum role
+    enum status
+    datetime created_at
+  }
+
+  CATEGORIES {
+    int id PK
+    varchar name UK
+    datetime created_at
+  }
+
+  LOST_ITEMS {
+    int id PK
+    int user_id FK
+    int category_id FK
+    varchar item_name
+    date item_date
+    varchar location
+    text description
+    varchar image_path
+    enum status
+    datetime created_at
+  }
+
+  FOUND_ITEMS {
+    int id PK
+    int user_id FK
+    int category_id FK
+    varchar item_name
+    date item_date
+    varchar location
+    text description
+    varchar image_path
+    enum status
+    datetime created_at
+  }
+
+  CLAIMS {
+    int id PK
+    int user_id FK
+    enum item_type
+    int item_id
+    text proof_details
+    enum status
+    int decided_by FK
+    datetime created_at
+    datetime decided_at
+  }
+
+  NOTIFICATIONS {
+    int id PK
+    int user_id FK "nullable for broadcast"
+    varchar message
+    bool is_read
+    datetime created_at
+  }
+
+  ADMIN_LOGS {
+    int id PK
+    int admin_id FK
+    varchar action
+    varchar details
+    datetime created_at
+  }
+
