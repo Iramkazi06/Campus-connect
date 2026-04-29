@@ -1,6 +1,6 @@
 # Campus Connect
 
-A modern web application for connecting students and faculty on campus.
+Campus Connect is a modern web application designed to help students and faculty connect, share information, and manage lost and found items on campus. The platform provides an intuitive interface for reporting lost items, claiming found items, and facilitating communication between users.
 
 ## Features
 
@@ -37,3 +37,7 @@ A modern web application for connecting students and faculty on campus.
 ## License
 
 MIT
+=======
+# Campus-connect
+Campus Connect is a modern web application designed to help students and faculty connect, share information, and manage lost and found items on campus. The platform provides an intuitive interface for reporting lost items, claiming found items, and facilitating communication between users
+>>>>>>> 6cb4d151cba89843b81ba9b844a1c57724d730e8
